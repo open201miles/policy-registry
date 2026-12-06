@@ -2,13 +2,13 @@
 
 # policy-registry
 
-[![CI](https://github.com/ellmos-ai/policy-registry/actions/workflows/ci.yml/badge.svg)](https://github.com/ellmos-ai/policy-registry/actions/workflows/ci.yml)
-[![Version: 0.2.4](https://img.shields.io/badge/version-0.2.4-blue.svg)](https://github.com/ellmos-ai/policy-registry/releases)
+[![CI](https://github.com/open201miles/policy-registry/actions/workflows/ci.yml/badge.svg)](https://github.com/open201miles/policy-registry/actions/workflows/ci.yml)
+[![Version: 0.2.4](https://img.shields.io/badge/version-0.2.4-blue.svg)](https://github.com/open201miles/policy-registry/releases)
 [![Python 3.10 | 3.11 | 3.12 | 3.13](https://img.shields.io/badge/python-3.10%20%7C%203.11%20%7C%203.12%20%7C%203.13-blue.svg)](https://www.python.org/downloads/)
 [![Ruff](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/astral-sh/ruff/main/assets/badge/v2.json)](https://github.com/astral-sh/ruff)
 [![Tests Passing](https://img.shields.io/badge/tests-174%20passed%20%7C%20100%25-brightgreen.svg)](tests/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![Platform: Windows | Linux | macOS](https://img.shields.io/badge/platform-Windows%20%7C%20Linux%20%7C%20macOS-lightgrey.svg)](https://github.com/ellmos-ai/policy-registry)
+[![Platform: Windows | Linux | macOS](https://img.shields.io/badge/platform-Windows%20%7C%20Linux%20%7C%20macOS-lightgrey.svg)](https://github.com/open201miles/policy-registry)
 [![Architecture: Local-First Pointer](https://img.shields.io/badge/architecture-Local--First%20Pointer-teal.svg)](ARCHITECTURE.md)
 [![Security: Local-First / Non-Elevation](https://img.shields.io/badge/security-Local--First%20%7C%20Non--Elevation-success.svg)](SECURITY.md)
 [![Security SLA: 48h / 5d](https://img.shields.io/badge/security%20SLA-48h%20%7C%205d%20triage-blue.svg)](SECURITY.md)
@@ -50,13 +50,13 @@
 
 `policy-registry` is an autonomous, reusable **LOCAL-FIRST** registry for policies, rules, and decisions. It stores metadata pointers and SHA-256 hashes referencing canonical sources rather than duplicating full text. This ensures local sources remain authoritative and discoverable even when OneDrive, `.SYNC`, or `system-gap-master` are unreachable.
 
-The complete decision-system bundle always includes [`decision-clicker`](https://github.com/ellmos-ai/decision-clicker) as its human writer and UI. Policy Registry owns pointer discovery and resolution; Decision Clicker performs guarded writes to the same `_DECISIONS` chain. This required composition does not create a Python import dependency between the two packages.
+The complete decision-system bundle always includes [`decision-clicker`](https://github.com/open201miles/decision-clicker) as its human writer and UI. Policy Registry owns pointer discovery and resolution; Decision Clicker performs guarded writes to the same `_DECISIONS` chain. This required composition does not create a Python import dependency between the two packages.
 
 ---
 
 ## Discovery Context
 
-When searching or integrating policy management in multi-agent environments, use the canonical search phrase `ellmos-ai/policy-registry`. Unlike server-based engines (such as Open Policy Agent / OPA, AWS IAM, or Kubernetes admission webhooks), `policy-registry` is strictly **local-first and pointer-based**:
+When searching or integrating policy management in multi-agent environments, use the canonical search phrase `open201miles/policy-registry`. Unlike server-based engines (such as Open Policy Agent / OPA, AWS IAM, or Kubernetes admission webhooks), `policy-registry` is strictly **local-first and pointer-based**:
 
 - **Target Ecosystem**: Autonomous LLM agent fleets (Codex, Gemini, Claude Desktop, Antigravity) and offline microservices.
 - **Pointer-Only Architecture**: It never stores or duplicates full text in registry records, avoiding cloud sync corruption and stale file drifts.
@@ -291,18 +291,18 @@ The MCP extra is bounded to the maintained MCP SDK v1 line `>=1.28.1,<2`.
 
 | Repository | Purpose | Ecosystem |
 |---|---|---|
-| [`ellmos-ai/decision-clicker`](https://github.com/ellmos-ai/decision-clicker) | Human writer & UI for the decision-system bundle | `ellmos-ai` |
-| [`ellmos-ai/memoryhooker`](https://github.com/ellmos-ai/memoryhooker) | Hook-based long-term memory & context layer for LLM agents | `ellmos-ai` |
-| [`ellmos-ai/ellmos-scheduler`](https://github.com/ellmos-ai/ellmos-scheduler) | Deterministic task runner and scheduler for multi-agent workflows | `ellmos-ai` |
-| [`ellmos-ai/ellmos-voice-io`](https://github.com/ellmos-ai/ellmos-voice-io) | Speech I/O adapter for multimodal assistants | `ellmos-ai` |
-| [`ellmos-ai/lock-master`](https://github.com/ellmos-ai/lock-master) | Multi-agent locking & lease protocol for concurrent autonomous workflows | `ellmos-ai` |
-| [`ellmos-ai/coma`](https://github.com/ellmos-ai/coma) | Manages local job files and agent process startup/status through a file protocol; complements `policy-registry`'s pointer-based policy and decision resolution. | `ellmos-ai` |
-| [`ellmos-ai/ticket-master`](https://github.com/ellmos-ai/ticket-master) | Deterministic ticket management and lifecycle coordinator | `ellmos-ai` |
-| [`ellmos-ai/clutch`](https://github.com/ellmos-ai/clutch) | Task execution coordinator and agent runtime | `ellmos-ai` |
-| [`ellmos-ai/ellmos-controlcenter-mcp`](https://github.com/ellmos-ai/ellmos-controlcenter-mcp) | Gateway and orchestrator for local MCP tool bundles | `ellmos-ai` |
-| [`ellmos-ai/ellmos-filecommander-mcp`](https://github.com/ellmos-ai/ellmos-filecommander-mcp) | Local-first desktop file management MCP server | `ellmos-ai` |
-| [`ellmos-ai/ellmos-codecommander-mcp`](https://github.com/ellmos-ai/ellmos-codecommander-mcp) | AST-aware code analysis & transformation MCP server | `ellmos-ai` |
-| [`ellmos-ai/n8n-manager-mcp`](https://github.com/ellmos-ai/n8n-manager-mcp) | Local-first n8n workflow management MCP server | `ellmos-ai` |
+| [`open201miles/decision-clicker`](https://github.com/open201miles/decision-clicker) | Human writer & UI for the decision-system bundle | `ellmos-ai` |
+| [`open201miles/memoryhooker`](https://github.com/open201miles/memoryhooker) | Hook-based long-term memory & context layer for LLM agents | `ellmos-ai` |
+| [`open201miles/201miles-scheduler`](https://github.com/open201miles/201miles-scheduler) | Deterministic task runner and scheduler for multi-agent workflows | `ellmos-ai` |
+| [`open201miles/201miles-voice-io`](https://github.com/open201miles/201miles-voice-io) | Speech I/O adapter for multimodal assistants | `ellmos-ai` |
+| [`open201miles/lock-master`](https://github.com/open201miles/lock-master) | Multi-agent locking & lease protocol for concurrent autonomous workflows | `ellmos-ai` |
+| [`open201miles/coma`](https://github.com/open201miles/coma) | Manages local job files and agent process startup/status through a file protocol; complements `policy-registry`'s pointer-based policy and decision resolution. | `ellmos-ai` |
+| [`open201miles/ticket-master`](https://github.com/open201miles/ticket-master) | Deterministic ticket management and lifecycle coordinator | `ellmos-ai` |
+| [`open201miles/clutch`](https://github.com/open201miles/clutch) | Task execution coordinator and agent runtime | `ellmos-ai` |
+| [`open201miles/controlcenter-mcp`](https://github.com/open201miles/controlcenter-mcp) | Gateway and orchestrator for local MCP tool bundles | `ellmos-ai` |
+| [`open201miles/filecommander-mcp`](https://github.com/open201miles/filecommander-mcp) | Local-first desktop file management MCP server | `ellmos-ai` |
+| [`open201miles/codecommander-mcp`](https://github.com/open201miles/codecommander-mcp) | AST-aware code analysis & transformation MCP server | `ellmos-ai` |
+| [`open201miles/n8n-manager-mcp`](https://github.com/open201miles/n8n-manager-mcp) | Local-first n8n workflow management MCP server | `ellmos-ai` |
 | [`dev-bricks/automation-master`](https://github.com/dev-bricks/automation-master) | Local-first event-sourcing ledger and credit-gate automation engine | `dev-bricks` |
 | [`dev-bricks/DevCenter`](https://github.com/dev-bricks/DevCenter) | Developer workspace and automation cockpit | `dev-bricks` |
 | [`dev-bricks/CodeBox`](https://github.com/dev-bricks/CodeBox) | Safe multi-language sandboxed execution environment | `dev-bricks` |
@@ -354,7 +354,7 @@ See the complete [MARKETING-LOG.txt](MARKETING-LOG.txt) for full matrices and au
 - **Initial Response SLA**: Within 48 hours of report submission.
 - **Triage Assessment SLA**: Within 5 business days.
 - **Security Contacts**: `security@ellmos.ai` | `security@open-bricks.org` | `support@lukasgeiger.com` | `lukas@open-bricks.org`
-- **Private Advisory**: [Submit Security Advisory](https://github.com/ellmos-ai/policy-registry/security/advisories)
+- **Private Advisory**: [Submit Security Advisory](https://github.com/open201miles/policy-registry/security/advisories)
 - **Full Policy**: See [SECURITY.md](SECURITY.md) for details on supported versions and cryptographic delegation boundaries.
 
 ---

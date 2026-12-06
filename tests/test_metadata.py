@@ -161,7 +161,7 @@ def test_readme_and_readme_de_parity_and_structure():
     assert en_mermaid_count == de_mermaid_count, "Mermaid diagram count mismatch between EN and DE READMEs"
 
     # Both must link to sibling tools
-    for tool in ["memoryhooker", "ellmos-scheduler", "ellmos-voice-io", "automation-master", "CodeBox"]:
+    for tool in ["memoryhooker", "201miles-scheduler", "201miles-voice-io", "automation-master", "CodeBox"]:
         assert tool in readme_en, f"Tool '{tool}' missing from README.md"
         assert tool in readme_de, f"Tool '{tool}' missing from README_de.md"
 
@@ -392,14 +392,14 @@ def test_sibling_ecosystem_matrix_parity():
     siblings = [
         "decision-clicker",
         "memoryhooker",
-        "ellmos-scheduler",
-        "ellmos-voice-io",
+        "201miles-scheduler",
+        "201miles-voice-io",
         "lock-master",
         "ticket-master",
         "clutch",
-        "ellmos-controlcenter-mcp",
-        "ellmos-filecommander-mcp",
-        "ellmos-codecommander-mcp",
+        "controlcenter-mcp",
+        "filecommander-mcp",
+        "codecommander-mcp",
         "n8n-manager-mcp",
         "automation-master",
         "DevCenter",
