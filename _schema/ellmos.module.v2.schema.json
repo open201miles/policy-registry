@@ -67,6 +67,16 @@
     "description": {
       "type": "string"
     },
+    "description_i18n": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["de", "en"],
+      "properties": {
+        "de": {"type": "string", "minLength": 1, "maxLength": 400},
+        "en": {"type": "string", "minLength": 1, "maxLength": 400}
+      },
+      "description": "Optional short, plain-language module description in German and English (A12). Display text only; `description` stays the single default string."
+    },
     "package": {
       "type": [
         "string",
