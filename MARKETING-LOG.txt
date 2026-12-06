@@ -1,16 +1,16 @@
-# MARKETING-LOG: ellmos-ai/policy-registry
+# MARKETING-LOG: open201miles/policy-registry
 # Discoverability, Visual Architecture, SEO, Ecosystem & Repository Hygiene
 Date: 2026-09-12
 Operator: Antigravity / Gemini (via GITHUBBOT Pfad B)
-Target Repo: ellmos-ai/policy-registry
+Target Repo: open201miles/policy-registry
 Canonical Path: C:\_Local_DEV\repos\policy-registry
 Version: 0.2.3
 
 # Audit & Action Tracking:
-# [2026-08-21 14:00:00 CEST] [GITHUBBOT_ONE_REPO_CLEANER] ACTION: PFAD_A_BASELINE | REPO: ellmos-ai/policy-registry | SCOPE: Initial baseline audit and clean check.
-# [2026-09-08 22:45:00 CEST] [GITHUBBOT_ONE_REPO_MARKETING_AND_DESIGN] ACTION: PFAD_B_UPGRADE | REPO: ellmos-ai/policy-registry | SCOPE: Pfad B discoverability baseline, 14-point quick navigation in README.md & README_de.md, dual mermaid diagrams (flowchart & sequence with autonumber), 10 governance invariants, sibling tools ecosystem matrix, and contract tests (version 0.2.1).
-# [2026-09-10 10:23:00 CEST] [GITHUBBOT_ONE_REPO_CLEANER] ACTION: PFAD_A_HYGIENE | REPO: ellmos-ai/policy-registry | SCOPE: Standardized pytest test runner options (-ra -v), hardened .gitignore against multi-host conflicts and locks, synchronized version 0.2.2.
-# [2026-09-12 02:50:00 CEST] [GITHUBBOT_ONE_REPO_MARKETING_AND_DESIGN] ACTION: PFAD_B_UPGRADE | REPO: ellmos-ai/policy-registry | SCOPE: Comprehensive 16-Point Quick Navigation standard with 100% reciprocal anchor parity (#third-party-licenses--transparency / #drittanbieter-lizenzen--transparenz, #marketing--target-personas / #marketing--zielgruppen), canonical invariant identifiers (INV-LOCAL-01 to INV-SLA-10), audited THIRD_PARTY_LICENSES.md (100% permissive open-source stack), modernized MARKETING-LOG.txt with 4 personas, 5-way competitive matrix, extended PEP 621 project URLs in pyproject.toml ("Third-Party Licenses", "Marketing-Log", "LLM-Ready"), version bump to 0.2.3 across all code and manifests, llms.txt synchronization, and automated contract test suite expansion (164 tests 100% green).
+# [2026-08-21 14:00:00 CEST] [GITHUBBOT_ONE_REPO_CLEANER] ACTION: PFAD_A_BASELINE | REPO: open201miles/policy-registry | SCOPE: Initial baseline audit and clean check.
+# [2026-09-08 22:45:00 CEST] [GITHUBBOT_ONE_REPO_MARKETING_AND_DESIGN] ACTION: PFAD_B_UPGRADE | REPO: open201miles/policy-registry | SCOPE: Pfad B discoverability baseline, 14-point quick navigation in README.md & README_de.md, dual mermaid diagrams (flowchart & sequence with autonumber), 10 governance invariants, sibling tools ecosystem matrix, and contract tests (version 0.2.1).
+# [2026-09-10 10:23:00 CEST] [GITHUBBOT_ONE_REPO_CLEANER] ACTION: PFAD_A_HYGIENE | REPO: open201miles/policy-registry | SCOPE: Standardized pytest test runner options (-ra -v), hardened .gitignore against multi-host conflicts and locks, synchronized version 0.2.2.
+# [2026-09-12 02:50:00 CEST] [GITHUBBOT_ONE_REPO_MARKETING_AND_DESIGN] ACTION: PFAD_B_UPGRADE | REPO: open201miles/policy-registry | SCOPE: Comprehensive 16-Point Quick Navigation standard with 100% reciprocal anchor parity (#third-party-licenses--transparency / #drittanbieter-lizenzen--transparenz, #marketing--target-personas / #marketing--zielgruppen), canonical invariant identifiers (INV-LOCAL-01 to INV-SLA-10), audited THIRD_PARTY_LICENSES.md (100% permissive open-source stack), modernized MARKETING-LOG.txt with 4 personas, 5-way competitive matrix, extended PEP 621 project URLs in pyproject.toml ("Third-Party Licenses", "Marketing-Log", "LLM-Ready"), version bump to 0.2.3 across all code and manifests, llms.txt synchronization, and automated contract test suite expansion (164 tests 100% green).
 
 ================================================================================
 1. REPOSITORY AUDIT & DISCOVERABILITY BASELINE
@@ -25,7 +25,7 @@ Version: 0.2.3
   * Fail-Closed Precedence & Advisory Guidance: Ambiguous, missing, or conflicting norms return status code 2 with advisory TOM-lm guidance and `automatic_authority: false`.
   * Effective Interaction Authority: Evaluates `governance-bound` (default), `user-sovereign`, and `chat-authority-only` modes with session override and project fallback.
   * 100% Local-First & Zero-Egress: Zero network sockets, zero unauthenticated telemetry, pure local filesystem execution (`~/.policy-registry/registry.json`).
-- Sibling Ecosystem Integration: Pairs directly with `ellmos-ai/decision-clicker` as human writer & UI, `ellmos-ai/memoryhooker` for long-term memory, `ellmos-ai/ellmos-scheduler` for scheduled tasks, `ellmos-ai/lock-master` for concurrent agent locking, and developer tooling across `dev-bricks` and `open-bricks`.
+- Sibling Ecosystem Integration: Pairs directly with `open201miles/decision-clicker` as human writer & UI, `open201miles/memoryhooker` for long-term memory, `open201miles/201miles-scheduler` for scheduled tasks, `open201miles/lock-master` for concurrent agent locking, and developer tooling across `dev-bricks` and `open-bricks`.
 
 ================================================================================
 2. TARGET PERSONAS & USER JOURNEYS
@@ -114,17 +114,17 @@ German (DE):
 
 | Repository | Purpose | Ecosystem |
 |:---|:---|:---|
-| `ellmos-ai/decision-clicker` | Human writer & UI for the decision-system bundle | `ellmos-ai` |
-| `ellmos-ai/memoryhooker` | Hook-based long-term memory & context layer for LLM agents | `ellmos-ai` |
-| `ellmos-ai/ellmos-scheduler` | Deterministic task runner and scheduler for multi-agent workflows | `ellmos-ai` |
-| `ellmos-ai/ellmos-voice-io` | Speech I/O adapter for multimodal assistants | `ellmos-ai` |
-| `ellmos-ai/lock-master` | Multi-agent locking & lease protocol for concurrent autonomous workflows | `ellmos-ai` |
-| `ellmos-ai/ticket-master` | Deterministic ticket management and lifecycle coordinator | `ellmos-ai` |
-| `ellmos-ai/clutch` | Task execution coordinator and agent runtime | `ellmos-ai` |
-| `ellmos-ai/ellmos-controlcenter-mcp` | Gateway and orchestrator for local MCP tool bundles | `ellmos-ai` |
-| `ellmos-ai/ellmos-filecommander-mcp` | Local-first desktop file management MCP server | `ellmos-ai` |
-| `ellmos-ai/ellmos-codecommander-mcp` | AST-aware code analysis & transformation MCP server | `ellmos-ai` |
-| `ellmos-ai/n8n-manager-mcp` | Local-first n8n workflow management MCP server | `ellmos-ai` |
+| `open201miles/decision-clicker` | Human writer & UI for the decision-system bundle | `ellmos-ai` |
+| `open201miles/memoryhooker` | Hook-based long-term memory & context layer for LLM agents | `ellmos-ai` |
+| `open201miles/201miles-scheduler` | Deterministic task runner and scheduler for multi-agent workflows | `ellmos-ai` |
+| `open201miles/201miles-voice-io` | Speech I/O adapter for multimodal assistants | `ellmos-ai` |
+| `open201miles/lock-master` | Multi-agent locking & lease protocol for concurrent autonomous workflows | `ellmos-ai` |
+| `open201miles/ticket-master` | Deterministic ticket management and lifecycle coordinator | `ellmos-ai` |
+| `open201miles/clutch` | Task execution coordinator and agent runtime | `ellmos-ai` |
+| `open201miles/controlcenter-mcp` | Gateway and orchestrator for local MCP tool bundles | `ellmos-ai` |
+| `open201miles/filecommander-mcp` | Local-first desktop file management MCP server | `ellmos-ai` |
+| `open201miles/codecommander-mcp` | AST-aware code analysis & transformation MCP server | `ellmos-ai` |
+| `open201miles/n8n-manager-mcp` | Local-first n8n workflow management MCP server | `ellmos-ai` |
 | `dev-bricks/automation-master` | Local-first event-sourcing ledger and credit-gate automation engine | `dev-bricks` |
 | `dev-bricks/DevCenter` | Developer workspace and automation cockpit | `dev-bricks` |
 | `dev-bricks/CodeBox` | Safe multi-language sandboxed execution environment | `dev-bricks` |

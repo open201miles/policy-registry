@@ -32,7 +32,7 @@ If you discover a potential security vulnerability or integrity flaw in `policy-
 - **Primary Security Contact**: `security@ellmos.ai`
 - **Umbrella Security Contact**: `security@open-bricks.org` / `lukas@open-bricks.org`
 - **Maintainer Direct**: `support@lukasgeiger.com`
-- **GitHub Security Advisories**: [Open Private Security Advisory](https://github.com/ellmos-ai/policy-registry/security/advisories)
+- **GitHub Security Advisories**: [Open Private Security Advisory](https://github.com/open201miles/policy-registry/security/advisories)
 
 #### Security SLAs
 - **Initial Response SLA**: Within 48 hours of receipt.
@@ -71,7 +71,7 @@ Wenn Sie eine potenzielle Sicherheitslücke oder einen Integritätsfehler in `po
 - **Primärer Sicherheitskontakt**: `security@ellmos.ai`
 - **Dachverband-Sicherheitskontakt**: `security@open-bricks.org` / `lukas@open-bricks.org`
 - **Entwickler-Direktkontakt**: `support@lukasgeiger.com`
-- **GitHub Security Advisories**: [Private Sicherheitsmeldung einreichen](https://github.com/ellmos-ai/policy-registry/security/advisories)
+- **GitHub Security Advisories**: [Private Sicherheitsmeldung einreichen](https://github.com/open201miles/policy-registry/security/advisories)
 
 #### Sicherheits-SLAs
 - **Erstreaktions-SLA**: Innerhalb von 48 Stunden nach Eingang.
