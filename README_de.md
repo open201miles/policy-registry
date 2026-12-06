@@ -2,13 +2,13 @@
 
 # policy-registry
 
-[![CI](https://github.com/ellmos-ai/policy-registry/actions/workflows/ci.yml/badge.svg)](https://github.com/ellmos-ai/policy-registry/actions/workflows/ci.yml)
-[![Version: 0.2.4](https://img.shields.io/badge/version-0.2.4-blue.svg)](https://github.com/ellmos-ai/policy-registry/releases)
+[![CI](https://github.com/open201miles/policy-registry/actions/workflows/ci.yml/badge.svg)](https://github.com/open201miles/policy-registry/actions/workflows/ci.yml)
+[![Version: 0.2.4](https://img.shields.io/badge/version-0.2.4-blue.svg)](https://github.com/open201miles/policy-registry/releases)
 [![Python 3.10 | 3.11 | 3.12 | 3.13](https://img.shields.io/badge/python-3.10%20%7C%203.11%20%7C%203.12%20%7C%203.13-blue.svg)](https://www.python.org/downloads/)
 [![Ruff](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/astral-sh/ruff/main/assets/badge/v2.json)](https://github.com/astral-sh/ruff)
 [![Tests Passing](https://img.shields.io/badge/tests-174%20passed%20%7C%20100%25-brightgreen.svg)](tests/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![Platform: Windows | Linux | macOS](https://img.shields.io/badge/platform-Windows%20%7C%20Linux%20%7C%20macOS-lightgrey.svg)](https://github.com/ellmos-ai/policy-registry)
+[![Platform: Windows | Linux | macOS](https://img.shields.io/badge/platform-Windows%20%7C%20Linux%20%7C%20macOS-lightgrey.svg)](https://github.com/open201miles/policy-registry)
 [![Architecture: Local-First Pointer](https://img.shields.io/badge/architecture-Local--First%20Pointer-teal.svg)](ARCHITECTURE.md)
 [![Security: Local-First / Non-Elevation](https://img.shields.io/badge/security-Local--First%20%7C%20Non--Elevation-success.svg)](SECURITY.md)
 [![Security response targets: 48h / 5d best effort](https://img.shields.io/badge/security%20response-48h%20%7C%205d%20best%20effort-blue.svg)](SECURITY.md)
@@ -50,13 +50,13 @@
 
 `policy-registry` ist ein eigenständiges, wiederverwendbares **LOCAL-FIRST**-Register für Policies, Regeln und Entscheidungen. Es speichert Metadaten und Pointer auf kanonische Quellen, nicht deren Volltext. Dadurch bleiben lokale Quellen autoritativ und auffindbar, auch wenn OneDrive, `.SYNC` oder `system-gap-master` nicht verfügbar sind.
 
-Zum vollständigen Entscheidungssystem-Bundle gehört [`decision-clicker`](https://github.com/ellmos-ai/decision-clicker) fest als menschlicher Writer und Benutzeroberfläche. Policy Registry besitzt die Pointer-Suche und Auflösung; Decision Clicker schreibt kontrolliert in dieselbe `_DECISIONS`-Kette. Diese verpflichtende Komposition erzeugt keine Python-Importabhängigkeit zwischen beiden Paketen.
+Zum vollständigen Entscheidungssystem-Bundle gehört [`decision-clicker`](https://github.com/open201miles/decision-clicker) fest als menschlicher Writer und Benutzeroberfläche. Policy Registry besitzt die Pointer-Suche und Auflösung; Decision Clicker schreibt kontrolliert in dieselbe `_DECISIONS`-Kette. Diese verpflichtende Komposition erzeugt keine Python-Importabhängigkeit zwischen beiden Paketen.
 
 ---
 
 ## Discovery-Kontext
 
-Für die Einbindung in Multi-Agenten-Umgebungen und Suchanfragen lautet die kanonische Suchphrase `ellmos-ai/policy-registry`. Im Gegensatz zu cloudbasierten Policy-Engines (wie Open Policy Agent / OPA, AWS IAM oder Kubernetes-Admission-Webhooks) ist `policy-registry` strikt **lokal-first und zeigerbasiert**:
+Für die Einbindung in Multi-Agenten-Umgebungen und Suchanfragen lautet die kanonische Suchphrase `open201miles/policy-registry`. Im Gegensatz zu cloudbasierten Policy-Engines (wie Open Policy Agent / OPA, AWS IAM oder Kubernetes-Admission-Webhooks) ist `policy-registry` strikt **lokal-first und zeigerbasiert**:
 
 - **Ziel-Ökosystem**: Autonome LLM-Agentenflotten (Codex, Gemini, Claude Desktop, Antigravity) und Offline-Systeme.
 - **Reine Zeiger-Architektur (Pointer-Only)**: Keine Duplikation von Volltexten im Register, wodurch Cloud-Sync-Konflikte und Dateidrift verhindert werden.
@@ -293,18 +293,18 @@ Das MCP-Extra bleibt bis zu einer ausdrücklich getesteten v2-Migration auf die 
 
 | Repository | Zweck | Ökosystem |
 |---|---|---|
-| [`ellmos-ai/decision-clicker`](https://github.com/ellmos-ai/decision-clicker) | Menschlicher Writer & UI für das Entscheidungssystem-Bundle | `ellmos-ai` |
-| [`ellmos-ai/memoryhooker`](https://github.com/ellmos-ai/memoryhooker) | Hook-basiertes Gedächtnis- und Kontextmanagementsystem für LLM-Agenten | `ellmos-ai` |
-| [`ellmos-ai/ellmos-scheduler`](https://github.com/ellmos-ai/ellmos-scheduler) | Deterministischer Scheduler und Task-Runner für Agenten-Pipelines | `ellmos-ai` |
-| [`ellmos-ai/ellmos-voice-io`](https://github.com/ellmos-ai/ellmos-voice-io) | Sprach-Ein-/Ausgabe-Adapter für multimodale Assistenten | `ellmos-ai` |
-| [`ellmos-ai/lock-master`](https://github.com/ellmos-ai/lock-master) | Multi-Agent Locking- & Lease-Protokoll für koordinierte Workflows | `ellmos-ai` |
-| [`ellmos-ai/coma`](https://github.com/ellmos-ai/coma) | Verwaltet lokale Jobdateien und startet Agentenprozesse beziehungsweise erfasst ihren Status über ein Dateiprotokoll; ergänzt die pointerbasierte Richtlinien- und Entscheidungsauflösung von `policy-registry`. | `ellmos-ai` |
-| [`ellmos-ai/ticket-master`](https://github.com/ellmos-ai/ticket-master) | Deterministisches Ticket-Management und Lebenszyklus-Koordination | `ellmos-ai` |
-| [`ellmos-ai/clutch`](https://github.com/ellmos-ai/clutch) | Task-Ausführungs-Koordinator und Agenten-Laufzeitumgebung | `ellmos-ai` |
-| [`ellmos-ai/ellmos-controlcenter-mcp`](https://github.com/ellmos-ai/ellmos-controlcenter-mcp) | Gateway und Orchestrator für lokale MCP-Werkzeugbündel | `ellmos-ai` |
-| [`ellmos-ai/ellmos-filecommander-mcp`](https://github.com/ellmos-ai/ellmos-filecommander-mcp) | Local-First Desktop-Dateiverwaltungs-MCP-Server | `ellmos-ai` |
-| [`ellmos-ai/ellmos-codecommander-mcp`](https://github.com/ellmos-ai/ellmos-codecommander-mcp) | AST-basierter Code-Analyse- & Transformations-MCP-Server | `ellmos-ai` |
-| [`ellmos-ai/n8n-manager-mcp`](https://github.com/ellmos-ai/n8n-manager-mcp) | Local-First n8n Workflow-Management-MCP-Server | `ellmos-ai` |
+| [`open201miles/decision-clicker`](https://github.com/open201miles/decision-clicker) | Menschlicher Writer & UI für das Entscheidungssystem-Bundle | `ellmos-ai` |
+| [`open201miles/memoryhooker`](https://github.com/open201miles/memoryhooker) | Hook-basiertes Gedächtnis- und Kontextmanagementsystem für LLM-Agenten | `ellmos-ai` |
+| [`open201miles/201miles-scheduler`](https://github.com/open201miles/201miles-scheduler) | Deterministischer Scheduler und Task-Runner für Agenten-Pipelines | `ellmos-ai` |
+| [`open201miles/201miles-voice-io`](https://github.com/open201miles/201miles-voice-io) | Sprach-Ein-/Ausgabe-Adapter für multimodale Assistenten | `ellmos-ai` |
+| [`open201miles/lock-master`](https://github.com/open201miles/lock-master) | Multi-Agent Locking- & Lease-Protokoll für koordinierte Workflows | `ellmos-ai` |
+| [`open201miles/coma`](https://github.com/open201miles/coma) | Verwaltet lokale Jobdateien und startet Agentenprozesse beziehungsweise erfasst ihren Status über ein Dateiprotokoll; ergänzt die pointerbasierte Richtlinien- und Entscheidungsauflösung von `policy-registry`. | `ellmos-ai` |
+| [`open201miles/ticket-master`](https://github.com/open201miles/ticket-master) | Deterministisches Ticket-Management und Lebenszyklus-Koordination | `ellmos-ai` |
+| [`open201miles/clutch`](https://github.com/open201miles/clutch) | Task-Ausführungs-Koordinator und Agenten-Laufzeitumgebung | `ellmos-ai` |
+| [`open201miles/controlcenter-mcp`](https://github.com/open201miles/controlcenter-mcp) | Gateway und Orchestrator für lokale MCP-Werkzeugbündel | `ellmos-ai` |
+| [`open201miles/filecommander-mcp`](https://github.com/open201miles/filecommander-mcp) | Local-First Desktop-Dateiverwaltungs-MCP-Server | `ellmos-ai` |
+| [`open201miles/codecommander-mcp`](https://github.com/open201miles/codecommander-mcp) | AST-basierter Code-Analyse- & Transformations-MCP-Server | `ellmos-ai` |
+| [`open201miles/n8n-manager-mcp`](https://github.com/open201miles/n8n-manager-mcp) | Local-First n8n Workflow-Management-MCP-Server | `ellmos-ai` |
 | [`dev-bricks/automation-master`](https://github.com/dev-bricks/automation-master) | Local-First Event-Sourcing Ledger und Credit-Gate Automation Engine | `dev-bricks` |
 | [`dev-bricks/DevCenter`](https://github.com/dev-bricks/DevCenter) | Entwickler-Arbeitsplatz und Automations-Cockpit | `dev-bricks` |
 | [`dev-bricks/CodeBox`](https://github.com/dev-bricks/CodeBox) | Sichere Multi-Sprachen Code-Ausführungsumgebung | `dev-bricks` |
@@ -355,7 +355,7 @@ Das vollständige [MARKETING-LOG.txt](MARKETING-LOG.txt) enthält alle Vergleich
 
 - **Erstreaktion (nach bestem Bemühen)**: Innerhalb von 48 Stunden nach Meldungseingang.
 - **Triage-Bewertung (nach bestem Bemühen)**: Innerhalb von 5 Werktagen.
-- **Kontakt**: [Private Meldefunktion von GitHub](https://github.com/ellmos-ai/policy-registry/security/advisories/new) (kein überwachtes Postfach; Ausweichweg in [SECURITY.md](SECURITY.md))
+- **Kontakt**: [Private Meldefunktion von GitHub](https://github.com/open201miles/policy-registry/security/advisories/new) (kein überwachtes Postfach; Ausweichweg in [SECURITY.md](SECURITY.md))
 - **Vollständige Richtlinie**: Siehe [SECURITY.md](SECURITY.md) für Einzelheiten zu unterstützten Versionen und kryptografischen Grenzen.
 
 ---

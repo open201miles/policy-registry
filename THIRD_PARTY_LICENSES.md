@@ -1,6 +1,6 @@
 # Third-Party Licenses & Transparency Notice
 
-> **Project:** `ellmos-ai/policy-registry`  
+> **Project:** `open201miles/policy-registry`  
 > **Audited:** 2026-09-12  
 > **Repository License:** [MIT License](LICENSE)  
 > **Architecture & Privacy:** 100% Local-First, Zero-Egress, Unprivileged User-Mode (`RunAsInvoker`), Cryptographic Ed25519 Delegation, Fail-Closed Governance
