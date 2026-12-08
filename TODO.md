@@ -4,7 +4,7 @@
 **Updated:** 2026-11-18
 **Auditor:** Gemini (Antigravity)
 **Reason:** Turnusgemäßer AI Modules Care Wartungslauf, Final-Gate-Härtung (10/10 PASS), PEP 561 py.typed & Pfadneutralität
-**Target Repo:** `ellmos-ai/policy-registry`
+**Target Repo:** `open201miles/policy-registry`
 
 Erledigte Aufgaben gehören nach `CHANGELOG.md` oder in den Abschnitt „Abgeschlossene Aufgaben“.
 

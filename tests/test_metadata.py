@@ -164,7 +164,7 @@ def test_readme_and_readme_de_parity_and_structure():
     assert en_mermaid_count == de_mermaid_count, "Mermaid diagram count mismatch between EN and DE READMEs"
 
     # Both must link to sibling tools
-    for tool in ["memoryhooker", "ellmos-scheduler", "ellmos-voice-io", "automation-master", "CodeBox"]:
+    for tool in ["memoryhooker", "201miles-scheduler", "201miles-voice-io", "automation-master", "CodeBox"]:
         assert tool in readme_en, f"Tool '{tool}' missing from README.md"
         assert tool in readme_de, f"Tool '{tool}' missing from README_de.md"
 
@@ -398,14 +398,14 @@ def test_sibling_ecosystem_matrix_parity():
     siblings = [
         "decision-clicker",
         "memoryhooker",
-        "ellmos-scheduler",
-        "ellmos-voice-io",
+        "201miles-scheduler",
+        "201miles-voice-io",
         "lock-master",
         "ticket-master",
         "clutch",
-        "ellmos-controlcenter-mcp",
-        "ellmos-filecommander-mcp",
-        "ellmos-codecommander-mcp",
+        "controlcenter-mcp",
+        "filecommander-mcp",
+        "codecommander-mcp",
         "n8n-manager-mcp",
         "automation-master",
         "DevCenter",
@@ -472,8 +472,9 @@ def test_pytest_configuration_and_flags():
     assert "--strict-markers" in addopts
     assert "--basetemp" not in addopts, "Relative --basetemp in addopts is forbidden (T-20261114-932985855)"
     assert pytest_opts.get("xfail_strict") is True
-    assert pytest_opts.get("asyncio_default_fixture_loop_scope") == "function"
-    assert ".pytest_temp" in pytest_opts.get("norecursedirs", [])
+    norecurse = set(pytest_opts.get("norecursedirs", []))
+    for pattern in [".*", "*.egg", "_darcs", "CVS", "{arch}", ".pytest_temp", "node_modules", "venv", ".venv"]:
+        assert pattern in norecurse, f"Missing norecursedirs pattern: {pattern}"
 
 
 def test_ci_workflow_pytest_flags():

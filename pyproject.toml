@@ -45,18 +45,18 @@ classifiers = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/ellmos-ai/policy-registry"
-Documentation = "https://github.com/ellmos-ai/policy-registry#readme"
-Repository = "https://github.com/ellmos-ai/policy-registry.git"
-Issues = "https://github.com/ellmos-ai/policy-registry/issues"
-Changelog = "https://github.com/ellmos-ai/policy-registry/blob/main/CHANGELOG.md"
-Security = "https://github.com/ellmos-ai/policy-registry/blob/main/SECURITY.md"
+Homepage = "https://github.com/open201miles/policy-registry"
+Documentation = "https://github.com/open201miles/policy-registry#readme"
+Repository = "https://github.com/open201miles/policy-registry.git"
+Issues = "https://github.com/open201miles/policy-registry/issues"
+Changelog = "https://github.com/open201miles/policy-registry/blob/main/CHANGELOG.md"
+Security = "https://github.com/open201miles/policy-registry/blob/main/SECURITY.md"
 Parent-Organization = "https://github.com/ellmos-ai"
 Umbrella = "https://github.com/open-bricks"
-"Third-Party Licenses" = "https://github.com/ellmos-ai/policy-registry/blob/main/THIRD_PARTY_LICENSES.md"
-"Contributing" = "https://github.com/ellmos-ai/policy-registry/blob/main/CONTRIBUTING.md"
-"Code of Conduct" = "https://github.com/ellmos-ai/policy-registry/blob/main/CODE_OF_CONDUCT.md"
-"LLM-Ready" = "https://github.com/ellmos-ai/policy-registry/blob/main/llms.txt"
+"Third-Party Licenses" = "https://github.com/open201miles/policy-registry/blob/main/THIRD_PARTY_LICENSES.md"
+"Contributing" = "https://github.com/open201miles/policy-registry/blob/main/CONTRIBUTING.md"
+"Code of Conduct" = "https://github.com/open201miles/policy-registry/blob/main/CODE_OF_CONDUCT.md"
+"LLM-Ready" = "https://github.com/open201miles/policy-registry/blob/main/llms.txt"
 
 [project.optional-dependencies]
 mcp = ["mcp>=1.28.1,<2"]
@@ -80,8 +80,7 @@ where = ["src"]
 testpaths = ["tests"]
 addopts = "-ra -v --strict-markers"
 xfail_strict = true
-asyncio_default_fixture_loop_scope = "function"
-norecursedirs = [".pytest_temp", ".pytest_cache", ".ruff_cache", ".git", "build", "dist"]
+norecursedirs = [".*", "*.egg", "_darcs", "CVS", "{arch}", ".pytest_temp", ".pytest_cache", ".ruff_cache", ".git", "build", "dist", "node_modules", "venv", ".venv"]
 pythonpath = ["src"]
 
 [tool.ruff]

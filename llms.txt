@@ -45,4 +45,4 @@ Test-suite: 181/181 passed (pytest, Python 3.12.10)
 
 ## Related Projects
 
-- [COMA](https://github.com/ellmos-ai/coma): local job-file management and agent process startup/status, complementary to policy-registry's pointer-based policy and decision resolution.
+- [COMA](https://github.com/open201miles/coma): local job-file management and agent process startup/status, complementary to policy-registry's pointer-based policy and decision resolution.
