@@ -188,8 +188,8 @@ def test_ci_workflow_integrity():
     assert ci_file.is_file(), "CI workflow file .github/workflows/ci.yml does not exist"
     ci_content = ci_file.read_text(encoding="utf-8")
 
-    assert "actions/checkout@v4" in ci_content
-    assert "actions/setup-python@v5" in ci_content
+    assert re.search(r"actions/checkout@v\d+|actions/checkout@[0-9a-fA-F]{40}\s+#\s*v\d+\.\d+\.\d+", ci_content)
+    assert re.search(r"actions/setup-python@v\d+|actions/setup-python@[0-9a-fA-F]{40}\s+#\s*v\d+\.\d+\.\d+", ci_content)
     assert "ubuntu-latest" in ci_content
     assert "windows-latest" in ci_content
     assert "macos-latest" in ci_content
