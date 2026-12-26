@@ -10,7 +10,9 @@
   "languages": ["de", "en"],
   "docs": {
     "readme": "README.md",
-    "doc_de": "README_de.md"
+    "doc_de": "README_de.md",
+    "changelog": "CHANGELOG.md",
+    "languages": ["de", "en"]
   },
   "provides": [
     "policy.registry",

@@ -6,7 +6,7 @@
 [![Version: 0.2.4](https://img.shields.io/badge/version-0.2.4-blue.svg)](https://github.com/open201miles/policy-registry/releases)
 [![Python 3.10 | 3.11 | 3.12 | 3.13](https://img.shields.io/badge/python-3.10%20%7C%203.11%20%7C%203.12%20%7C%203.13-blue.svg)](https://www.python.org/downloads/)
 [![Ruff](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/astral-sh/ruff/main/assets/badge/v2.json)](https://github.com/astral-sh/ruff)
-[![Tests Passing](https://img.shields.io/badge/tests-181%20passed%20%7C%20100%25-brightgreen.svg)](tests/)
+[![Tests](https://img.shields.io/badge/Tests-pytest-blue.svg)](tests/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Platform: Windows | Linux | macOS](https://img.shields.io/badge/platform-Windows%20%7C%20Linux%20%7C%20macOS-lightgrey.svg)](https://github.com/open201miles/policy-registry)
 [![Architecture: Local-First Pointer](https://img.shields.io/badge/architecture-Local--First%20Pointer-teal.svg)](ARCHITECTURE.md)
@@ -66,12 +66,13 @@ Für die Einbindung in Multi-Agenten-Umgebungen und Suchanfragen lautet die kano
 
 ## Teststatus
 
-Aktueller lokaler Nachweis vom 2026-11-18 (Python 3.12.10):
+Führe diese Prüfungen im Projektverzeichnis mit installierten Testabhängigkeiten aus.
 
-- `python -m pytest --collect-only` sammelt 181 Tests.
-- `python -m pytest` besteht mit 181/181 Tests (100% grün).
-- `ruff check .` besteht mit 0 Warnungen.
-- `python -m compileall -q .` kompiliert die gesamte Codebasis fehlerfrei.
+- `python -m pytest --collect-only` listet die Testfälle dieses Stands auf.
+- `python -m pytest -ra` weist übersprungene Tests einzeln aus. Der Abgleich mit der zentralen Schemavorlage benötigt Zugriff auf diese Vorlage. Die mitgelieferte Kopie und ihre Prüfsumme lassen sich offline prüfen.
+- `ruff check .` prüft den Quelltext. Der [CI-Lauf](https://github.com/open201miles/policy-registry/actions/workflows/ci.yml) zeigt die Ergebnisse je Plattform und Python-Version.
+
+Wie viel Code die Tests ausführen, lässt sich an der Zahl bestandener Tests allein nicht ablesen.
 
 ---
 

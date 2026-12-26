@@ -85,7 +85,7 @@ def test_llms_txt_integrity():
     assert llms_path.is_file(), "llms.txt is missing"
     content = llms_path.read_text(encoding="utf-8")
 
-    assert "ellmos-ai / policy-registry" in content
+    assert content.splitlines()[0] == "# open201miles / policy-registry"
     date_match = re.search(r"^Last-checked: (\d{4}-\d{2}-\d{2})$", content, re.MULTILINE)
     assert date_match, "Last-checked must be an ISO date"
     from datetime import date
