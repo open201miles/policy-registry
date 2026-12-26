@@ -20,7 +20,7 @@ Erledigte Aufgaben gehören nach `CHANGELOG.md` oder in den Abschnitt „Abgesch
 | Database Files | DONE | Keine Datenbankdateien versioniert; `*.db`, `*.sqlite`, `*.sqlite3` ignoriert. |
 | README.md & Architecture | DONE | Vollständige Spezifikation mit Quick-Navigation, Governance-Invarianten und ARCHITECTURE.md. |
 | LICENSE & Governance | DONE | MIT-Lizenz vorhanden; PEP 639 `license-files` deklariert; THIRD_PARTY_LICENSES.md gepflegt. |
-| Test Coverage | DONE | 100% Testabdeckung (181/181 Tests grün); Metadaten-, Schema- und Governance-Vertragstests integriert. |
+| Tests | DONE | Am 18.11.2026 bestanden 181 von 181 Tests. Die Codeabdeckung wurde damit nicht gemessen. Aktuelle Ergebnisse und ausgelassene Prüfungen zeigt `python -m pytest -ra`. |
 | **Overall** | **READY** | Alle 10 Release-Gates erfüllt. |
 
 ## Offene Aufgaben

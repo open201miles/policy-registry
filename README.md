@@ -6,7 +6,7 @@
 [![Version: 0.2.4](https://img.shields.io/badge/version-0.2.4-blue.svg)](https://github.com/open201miles/policy-registry/releases)
 [![Python 3.10 | 3.11 | 3.12 | 3.13](https://img.shields.io/badge/python-3.10%20%7C%203.11%20%7C%203.12%20%7C%203.13-blue.svg)](https://www.python.org/downloads/)
 [![Ruff](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/astral-sh/ruff/main/assets/badge/v2.json)](https://github.com/astral-sh/ruff)
-[![Tests Passing](https://img.shields.io/badge/tests-181%20passed%20%7C%20100%25-brightgreen.svg)](tests/)
+[![Tests](https://img.shields.io/badge/Tests-pytest-blue.svg)](tests/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Platform: Windows | Linux | macOS](https://img.shields.io/badge/platform-Windows%20%7C%20Linux%20%7C%20macOS-lightgrey.svg)](https://github.com/open201miles/policy-registry)
 [![Architecture: Local-First Pointer](https://img.shields.io/badge/architecture-Local--First%20Pointer-teal.svg)](ARCHITECTURE.md)
@@ -66,12 +66,13 @@ When searching or integrating policy management in multi-agent environments, use
 
 ## Test Status
 
-Verified local test pass as of 2026-11-18 (Python 3.12.10):
+Run these checks in a checkout with the test dependencies installed.
 
-- `python -m pytest --collect-only` collects 181 tests.
-- `python -m pytest` passes 181/181 tests (100% green).
-- `ruff check .` passes with 0 lint warnings.
-- `python -m compileall -q .` succeeds across the entire codebase.
+- `python -m pytest --collect-only` lists the cases in this revision.
+- `python -m pytest -ra` reports skipped tests separately. The source schema comparison needs access to the canonical template. The bundled schema and its pinned digest can be checked offline.
+- `ruff check .` checks the source. The [CI run](https://github.com/open201miles/policy-registry/actions/workflows/ci.yml) lists each platform and Python version.
+
+A passing test count alone gives no measure of code coverage.
 
 ---
 

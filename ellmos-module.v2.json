@@ -7,6 +7,13 @@
   "kind": "library",
   "status": "active",
   "visibility": "public",
+  "languages": ["de", "en"],
+  "docs": {
+    "readme": "README.md",
+    "doc_de": "README_de.md",
+    "changelog": "CHANGELOG.md",
+    "languages": ["de", "en"]
+  },
   "provides": [
     "policy.registry",
     "policy.resolve",
