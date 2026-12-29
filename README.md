@@ -12,8 +12,6 @@
 [![Architecture: Local-First Pointer](https://img.shields.io/badge/architecture-Local--First%20Pointer-teal.svg)](ARCHITECTURE.md)
 [![Security: Local-First / Non-Elevation](https://img.shields.io/badge/security-Local--First%20%7C%20Non--Elevation-success.svg)](SECURITY.md)
 [![Security response targets: 48h / 5d best effort](https://img.shields.io/badge/security%20response-48h%20%7C%205d%20best%20effort-blue.svg)](SECURITY.md)
-[![Privacy: 100% Offline](https://img.shields.io/badge/privacy-100%25%20Offline%20%7C%20Zero--Egress-brightgreen.svg)](SECURITY.md)
-[![Third-Party Audited](https://img.shields.io/badge/third--party-100%25%20permissive-brightgreen.svg)](THIRD_PARTY_LICENSES.md)
 [![Ecosystem: ellmos--ai](https://img.shields.io/badge/Ecosystem-ellmos--ai-purple.svg)](https://github.com/ellmos-ai)
 [![Umbrella: open--bricks](https://img.shields.io/badge/Umbrella-open--bricks-blue.svg)](https://github.com/open-bricks)
 [![LLM-Ready](https://img.shields.io/badge/LLM--Ready-llms.txt-orange.svg)](llms.txt)
@@ -26,7 +24,7 @@
 ## 🧭 Quick Navigation
 
 - [What is policy-registry?](#what-is-policy-registry)
-- [Discovery Context & Keywords](#discovery-context)
+- [Discovery Context](#discovery-context)
 - [Test Status & Verification](#test-status)
 - [System Architecture & Data Flow](#system-architecture)
 - [Scope Resolution & Hierarchical Precedence](#scope-resolution--hierarchical-precedence)
@@ -39,7 +37,7 @@
 - [Model Context Protocol (MCP) Server](#model-context-protocol-mcp-server)
 - [Sibling Projects & Ecosystem Matrix](#sibling-projects--ecosystem-matrix)
 - [Third-Party Licenses & Transparency](#third-party-licenses--transparency)
-- [Marketing & Target Personas](#marketing--target-personas)
+- [Target Personas](#target-personas)
 - [Security Policy & Vulnerability Reporting](#security-policy--vulnerability-reporting)
 - [Haftung & Liability Notice](#haftung--liability)
 
@@ -55,7 +53,7 @@ The complete decision-system bundle always includes [`decision-clicker`](https:/
 
 ## Discovery Context
 
-When searching or integrating policy management in multi-agent environments, use the canonical search phrase `open201miles/policy-registry`. Unlike server-based engines (such as Open Policy Agent / OPA, AWS IAM, or Kubernetes admission webhooks), `policy-registry` is strictly **local-first and pointer-based**:
+`policy-registry` manages rules for multi-agent environments. It is **local-first and pointer-based**: it stores where a rule lives, not its text.
 
 - **Target Ecosystem**: Autonomous LLM agent fleets (Codex, Gemini, Claude Desktop, Antigravity) and offline microservices.
 - **Pointer-Only Architecture**: It never stores or duplicates full text in registry records, avoiding cloud sync corruption and stale file drifts.
@@ -334,9 +332,7 @@ The MCP extra is bounded to the maintained MCP SDK v1 line `>=1.28.1,<2`.
 
 ---
 
-## Marketing & Target Personas
-
-To learn more about the strategic positioning, high-intent search taxonomy, competitive differentiation matrix (vs. Cloud Policy SaaS, Open Policy Agent, Static YAML/JSON), and detailed personas:
+## Target Personas
 
 - **Autonomous AI Agent Engineers & Swarm Operators**: Lightweight pointer queries without token-heavy full-text context overhead.
 - **Multi-Agent Governance & Policy Architects**: Deterministic scope precedence with Ed25519 cryptographic delegation.

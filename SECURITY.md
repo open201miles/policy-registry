@@ -1,5 +1,9 @@
 # Security Policy / Sicherheitsrichtlinie
 
+> **Response times:** This is a small open-source project. All response times named in this repository are goals, not commitments.
+>
+> **Antwortzeiten:** Dies ist ein kleines Open-Source-Projekt. Alle in diesem Repository genannten Antwortzeiten sind Ziele, keine Zusagen.
+
 [🇩🇪 Deutsche Version](#deutsche-sicherheitsrichtlinie) | [🇬🇧 English Version](#english-security-policy)
 
 ---
@@ -38,7 +42,7 @@ If you discover a potential security vulnerability or integrity flaw in `policy-
 - **Triage & Status Assessment**: Within 5 business days.
 - **Remediation & Advisory Publication**: Coordinated promptly with patch release.
 
-Please do not disclose security issues publicly via GitHub Issues or discussions until a fix has been released. We coordinate release remediation promptly.
+Please do not disclose security issues publicly via GitHub Issues or discussions until a fix has been released. We aim to acknowledge reports promptly and to coordinate the fix.
 
 ---
 
@@ -76,4 +80,4 @@ Wenn Sie eine potenzielle Sicherheitslücke oder einen Integritätsfehler in `po
 - **Triage & Statusbewertung**: Innerhalb von 5 Werktagen.
 - **Behebung & Advisory-Veröffentlichung**: Zeitnah koordinierte Bereitstellung des Patches.
 
-Bitte eröffnen Sie keine öffentlichen GitHub-Issues mit Details zu Sicherheitsvorfällen. Wir bestätigen den Eingang von Hinweisen verlässlich und koordinieren die Behebung umgehend.
+Bitte eröffnen Sie keine öffentlichen GitHub-Issues mit Details zu Sicherheitsvorfällen. Wir bemühen uns, den Eingang zeitnah zu bestätigen und die Behebung abzustimmen.
