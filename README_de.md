@@ -24,7 +24,7 @@
 ## 🧭 Schnellnavigation
 
 - [Was ist policy-registry?](#was-ist-policy-registry)
-- [Discovery-Kontext & Suchbegriffe](#discovery-kontext)
+- [Discovery-Kontext](#discovery-kontext)
 - [Teststatus & Verifikation](#teststatus)
 - [Systemarchitektur & Datenfluss](#systemarchitektur)
 - [Scope-Auflösung & Hierarchische Präzedenz](#scope-auflösung--hierarchische-präzedenz)
@@ -37,7 +37,7 @@
 - [Model Context Protocol (MCP) Server](#model-context-protocol-mcp-server)
 - [Geschwisterprojekte & Ökosystem-Matrix](#geschwisterprojekte--ökosystem-matrix)
 - [Drittanbieter-Lizenzen & Transparenz](#drittanbieter-lizenzen--transparenz)
-- [Marketing & Zielgruppen](#marketing--zielgruppen)
+- [Zielgruppen](#zielgruppen)
 - [Sicherheitsrichtlinie & Meldung von Schwachstellen](#sicherheitsrichtlinie--meldung-von-schwachstellen)
 - [Haftungsausschluss & Liability](#haftungsausschluss--liability)
 
@@ -334,9 +334,7 @@ Das MCP-Extra bleibt bis zu einer ausdrücklich getesteten v2-Migration auf die 
 
 ---
 
-## Marketing & Zielgruppen
-
-Detaillierte Informationen zu strategischer Positionierung, High-Intent-Suchbegriffen, Wettbewerbsmatrix (vs. Cloud-Policy-SaaS, Open Policy Agent, statische YAML/JSON-Dateien) und Zielgruppen:
+## Zielgruppen
 
 - **Autonome KI-Agenten-Entwickler & Schwarm-Operatoren**: Schlanke Zeiger-Abfragen ohne kontextüberlastenden Volltext im Prompt.
 - **Multi-Agenten-Governance- & System-Architekten**: Deterministische Scope-Präzedenz mit kryptografischer Ed25519-Delegationsprüfung.

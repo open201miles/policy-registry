@@ -299,7 +299,7 @@ def test_readme_quick_navigation_and_anchors():
         "#model-context-protocol-mcp-server",
         "#sibling-projects--ecosystem-matrix",
         "#third-party-licenses--transparency",
-        "#marketing--target-personas",
+        "#target-personas",
         "#security-policy--vulnerability-reporting",
         "#haftung--liability",
     ]
@@ -321,7 +321,7 @@ def test_readme_quick_navigation_and_anchors():
         "#model-context-protocol-mcp-server",
         "#geschwisterprojekte--ökosystem-matrix",
         "#drittanbieter-lizenzen--transparenz",
-        "#marketing--zielgruppen",
+        "#zielgruppen",
         "#sicherheitsrichtlinie--meldung-von-schwachstellen",
         "#haftungsausschluss--liability",
     ]

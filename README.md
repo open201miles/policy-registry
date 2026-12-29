@@ -24,7 +24,7 @@
 ## 🧭 Quick Navigation
 
 - [What is policy-registry?](#what-is-policy-registry)
-- [Discovery Context & Keywords](#discovery-context)
+- [Discovery Context](#discovery-context)
 - [Test Status & Verification](#test-status)
 - [System Architecture & Data Flow](#system-architecture)
 - [Scope Resolution & Hierarchical Precedence](#scope-resolution--hierarchical-precedence)
@@ -37,7 +37,7 @@
 - [Model Context Protocol (MCP) Server](#model-context-protocol-mcp-server)
 - [Sibling Projects & Ecosystem Matrix](#sibling-projects--ecosystem-matrix)
 - [Third-Party Licenses & Transparency](#third-party-licenses--transparency)
-- [Marketing & Target Personas](#marketing--target-personas)
+- [Target Personas](#target-personas)
 - [Security Policy & Vulnerability Reporting](#security-policy--vulnerability-reporting)
 - [Haftung & Liability Notice](#haftung--liability)
 
@@ -332,9 +332,7 @@ The MCP extra is bounded to the maintained MCP SDK v1 line `>=1.28.1,<2`.
 
 ---
 
-## Marketing & Target Personas
-
-To learn more about the strategic positioning, high-intent search taxonomy, competitive differentiation matrix (vs. Cloud Policy SaaS, Open Policy Agent, Static YAML/JSON), and detailed personas:
+## Target Personas
 
 - **Autonomous AI Agent Engineers & Swarm Operators**: Lightweight pointer queries without token-heavy full-text context overhead.
 - **Multi-Agent Governance & Policy Architects**: Deterministic scope precedence with Ed25519 cryptographic delegation.
