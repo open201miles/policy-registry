@@ -53,7 +53,7 @@ The complete decision-system bundle always includes [`decision-clicker`](https:/
 
 ## Discovery Context
 
-When searching or integrating policy management in multi-agent environments, use the canonical search phrase `open201miles/policy-registry`. Unlike server-based engines (such as Open Policy Agent / OPA, AWS IAM, or Kubernetes admission webhooks), `policy-registry` is strictly **local-first and pointer-based**:
+`policy-registry` manages rules for multi-agent environments. It is **local-first and pointer-based**: it stores where a rule lives, not its text.
 
 - **Target Ecosystem**: Autonomous LLM agent fleets (Codex, Gemini, Claude Desktop, Antigravity) and offline microservices.
 - **Pointer-Only Architecture**: It never stores or duplicates full text in registry records, avoiding cloud sync corruption and stale file drifts.

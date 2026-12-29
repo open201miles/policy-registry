@@ -53,7 +53,7 @@ Zum vollständigen Entscheidungssystem-Bundle gehört [`decision-clicker`](https
 
 ## Discovery-Kontext
 
-Für die Einbindung in Multi-Agenten-Umgebungen und Suchanfragen lautet die kanonische Suchphrase `open201miles/policy-registry`. Im Gegensatz zu cloudbasierten Policy-Engines (wie Open Policy Agent / OPA, AWS IAM oder Kubernetes-Admission-Webhooks) ist `policy-registry` strikt **lokal-first und zeigerbasiert**:
+`policy-registry` verwaltet Regeln für Multi-Agenten-Umgebungen. Es arbeitet **lokal und zeigerbasiert**: Gespeichert wird, wo eine Regel liegt, nicht ihr Text.
 
 - **Ziel-Ökosystem**: Autonome LLM-Agentenflotten (Codex, Gemini, Claude Desktop, Antigravity) und Offline-Systeme.
 - **Reine Zeiger-Architektur (Pointer-Only)**: Keine Duplikation von Volltexten im Register, wodurch Cloud-Sync-Konflikte und Dateidrift verhindert werden.
