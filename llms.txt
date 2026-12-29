@@ -1,10 +1,10 @@
-# ellmos-ai / policy-registry
+# open201miles / policy-registry
 
 > Local-first pointer registry for policies, rules, and decisions.
 
-Last-checked: 2026-11-18
+Last-checked: 2026-12-26
 Version: 0.2.4
-Test-suite: 181/181 passed (pytest, Python 3.12.10)
+Test-suite: `python -m pytest -ra` reports results and skips for this checkout. See the [CI workflow](https://github.com/open201miles/policy-registry/actions/workflows/ci.yml) for platform results.
 
 ## Summary
 
