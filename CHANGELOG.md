@@ -9,6 +9,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Module manifest compatibility
 
+- Sync the optional `interface_slots` declaration and content pin. An available interface can remain unassigned. Suggested roles do not grant rights or start an external connection.
 - Synchronize the shared v2 schema and its content pin. The optional `maintenance` field describes proposed checks. It does not activate work or grant permissions.
 
 ### Fixed
