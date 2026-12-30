@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Module manifest compatibility
+
+- Synchronize the shared v2 schema and its content pin. The optional `maintenance` field describes proposed checks. It does not activate work or grant permissions.
+
 ### Fixed
 - Security reporting channel: `SECURITY.md`, `README.md`, `README_de.md` and `THIRD_PARTY_LICENSES.md` advertised four e-mail addresses that are not deliverable. GitHub private vulnerability reporting is now the preferred channel, with a detail-free public-issue fallback for when the form is unavailable, and response times (including the README badge) are described as best-effort targets. `tests/test_metadata.py` forbids the dead addresses.
 
